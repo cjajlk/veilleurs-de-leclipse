@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#101924"><title>Veilleurs de l’Éclipse</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<section id="splash" class="splash" aria-labelledby="splash-title">
+ <div class="splash-paint" aria-hidden="true"></div>
+ <div class="splash-veil" aria-hidden="true"></div>
+ <div class="splash-embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+ <div class="studio-lockup"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="16.5"/><path d="M25 8a13 13 0 1 0 9 20A13 13 0 0 1 25 8Z"/><path d="M30 7v9m-4.5-4.5h9"/></svg><span>CJAJLK GAMES</span></div>
+ <div class="splash-type">
+  <div class="front-eyebrow"><span></span> CONTE NOCTURNE <span></span></div>
+  <h1 id="splash-title">Veilleurs <em>de l’Éclipse</em></h1>
+  <button type="button" class="splash-continue" id="splash-enter">Entrer <span aria-hidden="true">›</span></button>
+ </div>
+</section>
+<section class="front" id="front" hidden aria-label="Menu principal">
+ <div class="front-art" aria-hidden="true"></div>
+ <div class="front-shade" aria-hidden="true"></div>
+ <div class="front-content">
+  <div class="menu-bar"><span class="menu-brand"><i aria-hidden="true">◐</i> CJAJLK GAMES</span><button id="options-button" aria-controls="front-overlay" class="menu-gear" type="button" aria-label="Options" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.6 3.5h4.8l.6 2.8 2.6.9 2.4-.9 2 3.8-2 2 .1 2.7 1.8 1.8-2.2 3.4-2.6-1-2.4 1-.7 2.2H9.8l-.7-2.2-2.4-1-2.6 1-2.2-3.4 1.8-1.8.1-2.7-2-2 2-3.8 2.4.9 2.6-.9z"/><circle cx="12" cy="12.6" r="3.3"/></svg></button></div>
+  <div class="front-eyebrow"><span></span> CONTE NOCTURNE <span></span></div>
+  <h2>Veilleurs <em>de l’Éclipse</em></h2>
+  <nav aria-label="Menu du jeu">
+   <button id="play" class="play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7Z"/></svg><b>Jouer</b><span aria-hidden="true">›</span></button>
+   <div class="menu-tiles">
+    <button id="chapters-button" aria-controls="front-overlay" class="menu-tile tile-campaign" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l5-2 8 2.7 5-2V19l-5 2-8-2.7-5 2ZM8 3.5v14.8m8-12.1V21"/></svg><span><b>Campagne</b><small>Six chapitres</small></span></button>
+    <button id="collection-button" aria-controls="front-overlay" class="menu-tile tile-collection" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="13" height="17" rx="1.5"/><path d="M4 6v14a2 2 0 0 0 2 2h10m-3-15 2.5 4-2.5 4-2.5-4Z"/></svg><span><b>Collection</b><small>Deck et atelier</small></span></button>
+   </div>
+   <button id="journal-button" aria-controls="front-overlay" class="menu-journal" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5c-3-1.8-6-2-10-1v15c4-1 7-.8 10 1 3-1.8 6-2 10-1V4c-4-1-7-.8-10 1Zm0 0v15"/></svg> Journal <span>Défis et lexique</span></button>
+  </nav>
+ </div>
+ <div class="front-overlay" id="front-overlay" hidden>
+  <section class="front-card" role="dialog" aria-modal="true" aria-labelledby="front-card-title">
+   <div class="front-card-top"><div><div class="front-eyebrow">VEILLEURS DE L’ÉCLIPSE</div><h3 id="front-card-title"></h3></div><button id="front-close" aria-label="Retour au menu">✕</button></div>
+   <nav id="collection-tabs" hidden aria-label="Collection" class="inner-tabs"><button id="order-button" type="button" aria-pressed="false">L’Ordre <small>Deck</small></button><button id="workshop-button" type="button" aria-pressed="false">Atelier <small>Spécialisations</small></button></nav>
+   <nav id="journal-tabs" hidden aria-label="Journal" class="inner-tabs"><button id="challenges-button" type="button" aria-pressed="false">Défis <small>Titres</small></button><button id="lexicon-button" type="button" aria-pressed="false">Lexique <small>Tours et ombres</small></button></nav>
+   <section id="chapters" hidden aria-label="Carte interactive de campagne">
+    <div class="campaign-map">
+     <svg viewBox="0 0 380 280" preserveAspectRatio="none" aria-hidden="true"><path d="M53 210 Q91 204 117 169 T187 131 Q215 143 241 182 Q242 112 270 68 T330 111"/></svg>
+     <button id="chapter-one" class="map-pin pin-one" aria-pressed="false" aria-label="Clairière des Lucioles">I<span id="chapter-stars-0" class="pin-stars"></span><span id="chapter-expert-0" class="pin-expert" hidden></span></button>
+     <button id="chapter-two" class="map-pin pin-two" aria-pressed="false" aria-label="Rives des Phares">II<span id="chapter-stars-1" class="pin-stars"></span><span id="chapter-expert-1" class="pin-expert" hidden></span></button>
+     <button id="chapter-three" class="map-pin pin-three" aria-pressed="false" aria-label="Croisement Astral">III<span id="chapter-stars-2" class="pin-stars"></span><span id="chapter-expert-2" class="pin-expert" hidden></span></button>
+     <button id="chapter-four" class="map-pin pin-four" aria-pressed="false" aria-label="Sanctuaire du Méridien">IV<span id="chapter-stars-3" class="pin-stars"></span><span id="chapter-expert-3" class="pin-expert" hidden></span></button>
+     <button id="chapter-five" class="map-pin pin-five" aria-pressed="false" aria-label="Galeries du Givre">V<span id="chapter-stars-4" class="pin-stars"></span><span id="chapter-expert-4" class="pin-expert" hidden></span></button>
+     <button id="chapter-six" class="map-pin pin-six" aria-pressed="false" aria-label="Horloge des Failles">VI<span id="chapter-stars-5" class="pin-stars"></span><span id="chapter-expert-5" class="pin-expert" hidden></span></button>
+    </div>
+    <p class="map-legend"><span>★ Normal</span> <span>E ★ Expert</span></p><div class="map-detail"><div class="mission-switch" aria-label="Missions du chapitre"><button id="map-mission-1" aria-pressed="true">1 · Mission originale</button><button id="map-mission-2" aria-pressed="false">2 · Nouveau parcours</button></div><div class="front-eyebrow" id="map-eyebrow"></div><h4 id="map-title"></h4><p id="map-challenge"></p>
+     <div class="map-scoreboard" aria-label="Résultats de la mission">
+      <div class="scorecard normal"><b>Normal</b><span id="map-normal-stars" class="rating" role="img"></span><small id="map-record"></small></div>
+      <div class="scorecard expert" id="map-expert-card" hidden><b>Expert</b><span id="map-expert-stars" class="rating" role="img"></span><small id="expert-status"></small></div>
+     </div>
+     <p id="map-rewards"></p>
+     <div class="map-actions"><button id="map-go" class="play">Jouer en Normal ›</button><button id="map-expert" hidden>Jouer en Expert ›</button><button id="map-order" class="map-deck-link">Modifier le deck</button></div>
+    </div>
+   </section>
+   <section id="order" hidden aria-label="L’Ordre des Veilleurs">
+    <p class="order-sub">Prépare les tours de ta prochaine mission. Les règles et déblocages des chapitres restent les mêmes.</p>
+    <div class="order-label" id="order-chapter-label">Chapitre</div>
+    <div class="chapter-picker">
+     <button type="button" id="order-chapter" aria-describedby="order-chapter-label" aria-expanded="false" aria-controls="order-choices"><span id="order-current"></span><span aria-hidden="true">▾</span></button>
+     <div id="order-choices" class="chapter-choices" aria-label="Choisir le chapitre" hidden>
+      <button type="button" id="pick-0">I · Clairière</button><button type="button" id="pick-1">II · Les Rives</button>
+      <button type="button" id="pick-2">III · Croisement Astral</button><button type="button" id="pick-3">IV · Sanctuaire du Méridien</button><button type="button" id="pick-4">V · Galeries du Givre</button><button type="button" id="pick-5">VI · Horloge des Failles</button><button type="button" id="pick-6">I · 2 · Racines</button>
+<button type="button" id="pick-7">II · 2 · Marées</button>
+<button type="button" id="pick-8">III · 2 · Ponts du Voile</button>
+<button type="button" id="pick-9">IV · 2 · Faille du Bastion</button>
+<button type="button" id="pick-10">V · 2 · Balcon des Avalanches</button>
+<button type="button" id="pick-11">VI · 2 · Cadran Brisé</button>
+     </div>
+    </div>
+    <div class="order-slots" id="order-slots" aria-label="Deck sélectionné"></div>
+    <div class="order-cards" id="order-cards"></div>
+    <p id="order-status" role="status"></p>
+    <div class="map-actions"><button id="order-reset">Deck d’origine</button><button id="order-go" class="play">Briefing ›</button></div>
+   </section>
+   <section id="challenges" hidden aria-label="Défis du Méridien">
+    <p>Les récompenses se réclament une seule fois. Les marques du Méridien servent aux branches de l’Obélisque et du Phare Miroir.</p>
+    <div id="challenge-list"></div><h4>Insignes du Givre et des Failles</h4><div id="expert-badges"></div><h4>Titres des Remparts</h4><div id="rempart-challenges"></div><p id="challenge-message" role="status"></p>
+   </section>
+   <div id="brief" hidden>
+    <p id="brief-chapter"></p><p id="brief-expert" hidden>Expert : les ennemis arrivent dans un autre ordre et le revenu passif est réduit. Leurs points de vie ne changent pas.</p><h4>Ennemis de la mission</h4>
+    <ul id="brief-enemies"></ul><div id="brief-deck" class="brief-deck"></div><button id="brief-order">Modifier le deck</button>
+    <button id="brief-go" class="play">Entrer en mission <span aria-hidden="true">›</span></button>
+   </div>
+   <div id="lexicon" hidden>
+    <details open><summary>Ombres · 11 types</summary>
+     <dl><dt>Murmure</dt><dd>Ombre de base. Vitesse moyenne, peu résistante.</dd>
+     <dt>Feu follet noir</dt><dd>Fragile mais très rapide. Il dépasse les autres ombres.</dd>
+     <dt>Colosse de Basalte</dt><dd>Lent et cuirassé. Sa carapace s’ouvre quand il est ralenti. Il retire 3 cœurs s’il passe.</dd>
+     <dt>Spectre Voilé</dt><dd>Intouchable sous son voile. Le Phare Miroir le révèle. Il retire 2 cœurs s’il passe.</dd>
+     <dt>Éclipse Mineure</dt><dd>Boss très résistant. À mi-vie, trois Ombres liées maintiennent son bouclier. Il retire 8 cœurs s’il passe.</dd>
+     <dt>Éclaireur runique</dt><dd>Accélère brièvement à mi-vie. Son sprint se produit une seule fois.</dd>
+     <dt>Géant du Méridien</dt><dd>Déclenche deux poussées de cuirasse. Après chaque protection, il est plus vulnérable pendant quelques secondes. Il retire 10 cœurs s’il passe.</dd>
+     <dt>Carapace polaire</dt><dd>Résiste aux impacts : ondes, pièges et arcs la blessent normalement. Les ralentissements durent moins longtemps.</dd>
+     <dt>Matriarche du Givre</dt><dd>Gèle par impulsions les tours proches d’elle. Garde des tours éloignées pour prendre le relais.</dd>
+     <dt>Tisseur des Failles</dt><dd>Protège brièvement les ombres proches tant qu’il reste à leur côté. La Vigie l’attaque en priorité.</dd>
+     <dt>Horloge du Vide</dt><dd>Alterne toutes les 3,2 secondes entre résistance aux impacts et résistance aux arcanes.</dd></dl>
+    </details>
+    <details><summary>Tours · 8 types</summary>
+     <dl><dt>Lanterne · 50 ✦</dt><dd>Tire vite sur une cible à la fois.</dd>
+     <dt>Prisme · 75 ✦</dt><dd>Ralentit et blesse toutes les ombres dans son rayon. Ses variantes échangent portée et puissance du ralentissement.</dd>
+     <dt>Obélisque lunaire · 110 ✦</dt><dd>Tir lent et longue portée. Perce l’armure et vise les grosses ombres en priorité.</dd>
+     <dt>Phare Miroir · 90 ✦</dt><dd>Ne tire pas. Révèle les Spectres et augmente la portée et la cadence des tours proches.</dd>
+     <dt>Relais d’Orage</dt><dd>L’éclair saute entre des ennemis groupés. Les rebonds perdent en puissance.</dd>
+     <dt>Sceau du Guet</dt><dd>Piège à courte portée. Il gagne en puissance quand il attend sa cible : préfère les virages aux longues lignes.</dd>
+     <dt>Vigie d’Argent</dt><dd>Longue portée. Vise et blesse davantage les Tisseurs.</dd>
+     <dt>Astrolabe Voilé</dt><dd>Marque une cible : les autres tours lui infligent davantage de dégâts. Les marques ne s’additionnent pas.</dd></dl>
+    </details>
+   </div>
+   <div id="workshop" hidden>
+    <div class="workshop-mast"><span class="front-eyebrow">REGISTRE DES VEILLEURS</span><p id="workshop-balance"></p><small>Une marque par nouvelle vague terminée. Les branches équipées prennent effet à la prochaine tentative.</small></div>
+    <div class="tower-tabs" aria-label="Choisir la tour à examiner">
+      <button id="inspect-lanterne" aria-pressed="true"><img src="art/lanterne1.webp" alt="">Lanterne</button><button id="inspect-prisme" aria-pressed="false"><img src="art/prisme1.webp" alt="">Prisme</button>
+      <button id="inspect-obelisque" aria-pressed="false"><img src="art/obelisque1.webp" alt="">Obélisque</button><button id="inspect-miroir" aria-pressed="false"><img src="art/miroir1.webp" alt="">Phare</button>
+      <button id="inspect-orage" aria-pressed="false"><img src="art/orage1.webp" alt="">Orage</button><button id="inspect-sceau" aria-pressed="false"><img src="art/sceau1.webp" alt="">Sceau</button>
+      <button id="inspect-vigie" aria-pressed="false"><img src="art/vigie1.webp" alt="">Vigie</button><button id="inspect-astrolabe" aria-pressed="false"><img src="art/astrolabe1.webp" alt="">Astrolabe</button>
+    </div><div class="tower-inspect" id="tower-inspect"></div>
+    <details id="workshop-lanterne" class="workshop-family" open><summary>Branches de la Lanterne</summary><button id="classic-lanterne" class="spec-classic"></button><article class="spec-branch"><div class="spec-head"><b>Cadence</b><span id="rank-cadence"></span></div>
+  <div class="spec-stats" id="desc-cadence"></div><div class="spec-stats spec-next" id="next-cadence" hidden></div>
+  <div class="spec-actions"><button id="buy-cadence"></button><button id="equip-cadence"></button></div></article><article class="spec-branch"><div class="spec-head"><b>Critique</b><span id="rank-crit"></span></div>
+  <div class="spec-stats" id="desc-crit"></div><div class="spec-stats spec-next" id="next-crit" hidden></div>
+  <div class="spec-actions"><button id="buy-crit"></button><button id="equip-crit"></button></div></article></details><details id="workshop-prisme" class="workshop-family" open hidden><summary>Branches du Prisme</summary><button id="classic-prisme" class="spec-classic"></button><article class="spec-branch"><div class="spec-head"><b>Onde large</b><span id="rank-wide"></span></div>
+  <div class="spec-stats" id="desc-wide"></div><div class="spec-stats spec-next" id="next-wide" hidden></div>
+  <div class="spec-actions"><button id="buy-wide"></button><button id="equip-wide"></button></div></article><article class="spec-branch"><div class="spec-head"><b>Onde profonde</b><span id="rank-deep"></span></div>
+  <div class="spec-stats" id="desc-deep"></div><div class="spec-stats spec-next" id="next-deep" hidden></div>
+  <div class="spec-actions"><button id="buy-deep"></button><button id="equip-deep"></button></div></article></details>
+<section id="workshop-obelisque" class="workshop-family" hidden><h4>Branches de l’Obélisque</h4><button id="classic-obelisque" class="spec-classic"></button><article class="spec-branch"><div class="spec-head"><b>Perforation</b><span id="rank-perfo"></span></div><div class="spec-stats" id="desc-perfo"></div><div class="spec-stats spec-next" id="next-perfo" hidden></div><div class="spec-actions"><button id="buy-perfo"></button><button id="equip-perfo"></button></div></article><article class="spec-branch"><div class="spec-head"><b>Puissance</b><span id="rank-puissance"></span></div><div class="spec-stats" id="desc-puissance"></div><div class="spec-stats spec-next" id="next-puissance" hidden></div><div class="spec-actions"><button id="buy-puissance"></button><button id="equip-puissance"></button></div></article></section>
+<section id="workshop-miroir" class="workshop-family" hidden><h4>Branches du Phare Miroir</h4><button id="classic-miroir" class="spec-classic"></button><article class="spec-branch"><div class="spec-head"><b>Révélation</b><span id="rank-revelation"></span></div><div class="spec-stats" id="desc-revelation"></div><div class="spec-stats spec-next" id="next-revelation" hidden></div><div class="spec-actions"><button id="buy-revelation"></button><button id="equip-revelation"></button></div></article><article class="spec-branch"><div class="spec-head"><b>Soutien</b><span id="rank-soutien"></span></div><div class="spec-stats" id="desc-soutien"></div><div class="spec-stats spec-next" id="next-soutien" hidden></div><div class="spec-actions"><button id="buy-soutien"></button><button id="equip-soutien"></button></div></article></section>
+<section id="workshop-vigie" class="workshop-family" hidden><h4>Branches de la Vigie</h4><button id="classic-vigie" class="spec-classic"></button><article class="spec-branch"><div class="spec-head"><b>Longue-vue</b><span id="rank-longuevue"></span></div><div class="spec-stats" id="desc-longuevue"></div><div class="spec-stats spec-next" id="next-longuevue" hidden></div><div class="spec-actions"><button id="buy-longuevue"></button><button id="equip-longuevue"></button></div></article><article class="spec-branch"><div class="spec-head"><b>Brise-voile</b><span id="rank-brisevoile"></span></div><div class="spec-stats" id="desc-brisevoile"></div><div class="spec-stats spec-next" id="next-brisevoile" hidden></div><div class="spec-actions"><button id="buy-brisevoile"></button><button id="equip-brisevoile"></button></div></article></section>
+<section id="workshop-astrolabe" class="workshop-family" hidden><h4>Branches de l’Astrolabe</h4><button id="classic-astrolabe" class="spec-classic"></button><article class="spec-branch"><div class="spec-head"><b>Trace persistante</b><span id="rank-persist"></span></div><div class="spec-stats" id="desc-persist"></div><div class="spec-stats spec-next" id="next-persist" hidden></div><div class="spec-actions"><button id="buy-persist"></button><button id="equip-persist"></button></div></article><article class="spec-branch"><div class="spec-head"><b>Apogée</b><span id="rank-apogee"></span></div><div class="spec-stats" id="desc-apogee"></div><div class="spec-stats spec-next" id="next-apogee" hidden></div><div class="spec-actions"><button id="buy-apogee"></button><button id="equip-apogee"></button></div></article></section>
+    <section id="workshop-orage" class="workshop-family" hidden><h4>Branches du Relais d’Orage</h4><p>Actives dans les nouveaux parcours des Remparts.</p><button id="classic-orage" class="spec-classic"></button><article class="spec-branch"><div class="spec-head"><b>Arc lointain</b><span id="rank-tonnerre"></span></div><div class="spec-stats" id="desc-tonnerre"></div><div class="spec-stats spec-next" id="next-tonnerre" hidden></div><div class="spec-actions"><button id="buy-tonnerre"></button><button id="equip-tonnerre"></button></div></article><article class="spec-branch"><div class="spec-head"><b>Surtension</b><span id="rank-surtension"></span></div><div class="spec-stats" id="desc-surtension"></div><div class="spec-stats spec-next" id="next-surtension" hidden></div><div class="spec-actions"><button id="buy-surtension"></button><button id="equip-surtension"></button></div></article></section><section id="workshop-sceau" class="workshop-family" hidden><h4>Branches du Sceau du Guet</h4><p>Actives dans les nouveaux parcours des Remparts.</p><button id="classic-sceau" class="spec-classic"></button><article class="spec-branch"><div class="spec-head"><b>Embuscade</b><span id="rank-embuscade"></span></div><div class="spec-stats" id="desc-embuscade"></div><div class="spec-stats spec-next" id="next-embuscade" hidden></div><div class="spec-actions"><button id="buy-embuscade"></button><button id="equip-embuscade"></button></div></article><article class="spec-branch"><div class="spec-head"><b>Déclenchement rapide</b><span id="rank-reprise"></span></div><div class="spec-stats" id="desc-reprise"></div><div class="spec-stats spec-next" id="next-reprise" hidden></div><div class="spec-actions"><button id="buy-reprise"></button><button id="equip-reprise"></button></div></article></section><p id="new-tower-note" hidden>Cette tour n’a pas encore de branche permanente. Elle s’améliore pendant la mission.</p>
+    <p id="workshop-storage" hidden>Stockage indisponible : les changements restent dans cet onglet seulement.</p>
+   </div>
+   <div id="options" hidden><button id="sound" aria-pressed="true"><span>Son</span><b>Activé</b></button><button id="motion" aria-pressed="false"><span>Effets réduits</span><b>Non</b></button><button id="damage" aria-pressed="true"><span>Chiffres de dégâts</span><b>Oui</b></button></div>
+  </section>
+ </div>
+ <span class="front-version">ÉDITION WEB · R20 · L’ÉCLIPSE</span>
+</section>
+
+<main id="stage" class="stage" hidden>
+ <div class="board"><canvas id="map" width="960" height="640" aria-hidden="true"></canvas><div id="spots" aria-label="Socles de construction"></div></div>
+ <header class="hud"><div class="brand"><div class="sigil">◐</div><div><div class="eyebrow">VEILLEURS DE L’ÉCLIPSE</div><h1 id="stage-title">Clairière des Lucioles</h1></div></div>
+ <div class="stats"><div><strong id="shards">150</strong><small>Éclats</small></div><div><strong id="hp">20</strong><small>Cœur</small></div><div><strong id="count">0 / 5</strong><small>Vagues</small></div></div>
+ <div class="hud-tools"><button id="home" aria-label="Revenir à l’accueil">⌂</button><button id="full" aria-label="Plein écran" aria-pressed="false">⛶</button></div></header>
+ <div class="guide" id="guide">Touche un socle <b>+</b> pour construire.</div>
+ <section class="panel" id="panel" aria-label="Choix du socle" hidden>
+  <div class="panelhead"><div><div class="eyebrow">POSTE DE VEILLE</div><p id="hint" aria-live="polite"></p></div><button id="close" aria-label="Fermer les choix">✕</button></div>
+  <div id="builds" class="builds">
+ <button id="lanterne" disabled><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 5l8 9-2 17-6 6-6-6-2-17z" fill="#9a6c38" stroke="#f8c46e"/><path d="M21 10l5 8-5 12-5-12z" fill="#fff1bc"/></svg><span><b>Lanterne</b><small id="lantern-style">Tir rapide · 50 ✦</small></span></button>
+ <button id="prisme" disabled><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 4l12 15-12 18-12-18z" fill="#356d78" stroke="#a1fff1"/><path d="M21 4v33L9 19z" fill="#70cfc9"/><path d="M21 9l4 10-4 9-4-9z" fill="#eaffef"/></svg><span><b>Prisme</b><small id="prism-style">Ralentit · 75 ✦</small></span></button>
+ <button id="obelisque" hidden disabled><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 3l8 9 6 25H7l6-25z" fill="#6c719b" stroke="#cbcafa"/><path d="M21 7l5 8-5 8-5-8z" fill="#e2deff"/></svg><span><b>Obélisque</b><small>Perce l’armure · 110 ✦</small></span></button>
+ <button id="miroir" hidden disabled><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 5l11 15-11 13-11-13z" fill="#80c2d7" stroke="#e1fcff"/><path d="M9 34q-3-15 3-21m21 21q3-15-3-21M7 36h28" fill="none" stroke="#bbcce1" stroke-width="2"/></svg><span><b>Phare Miroir</b><small>Révèle · 90 ✦</small></span></button> <button id="orage" hidden disabled><span><b>Relais d’Orage</b><small>Rebonds · 100 ✦</small></span></button>
+ <button id="sceau" hidden disabled><span><b>Sceau du Guet</b><small>Piège chargé · 85 ✦</small></span></button> <button id="vigie" hidden disabled><span><b>Vigie d’Argent</b><small>Traque les Tisseurs · 105 ✦</small></span></button>
+ <button id="astrolabe" hidden disabled><span><b>Astrolabe Voilé</b><small>Marque · 75 ✦</small></span></button></div>
+  <section id="tower-stats" aria-label="Comparaison des statistiques de la tour" hidden><div id="stat-heading"></div><dl id="stat-rows"></dl></section>
+  <div id="actions" class="builds" hidden><button id="upgrade">Améliorer</button><button id="sell">Revendre</button></div>
+ </section>
+ <div class="wave"><div><div class="eyebrow" id="forecast">PROCHAINE VAGUE</div><div id="next"></div><small id="wave-note" hidden></small></div>
+  <div class="wave-controls"><button id="launch">Lancer la vague 1</button><button id="pause" aria-label="Mettre en pause" disabled>Ⅱ</button><button id="speed" aria-label="Changer la vitesse" aria-pressed="false">×1</button></div>
+ </div>
+ <div id="curtain" class="curtain" hidden><div class="end"><div class="eyebrow" id="end-chapter">LA CLAIRIÈRE DES LUCIOLES</div><h2 id="verdict"></h2><div id="end-score" class="end-score"><strong id="end-mode"></strong><span id="end-stars" class="rating" role="img"></span><small id="end-stars-label"></small></div><p id="endnote"></p><p id="end-passage"></p><p id="end-tip" hidden></p><p id="end-earn" hidden></p><p id="end-record"></p><button id="restart">Rejouer</button> <button id="end-workshop" hidden>Atelier</button> <button id="end-map">Campagne</button> <button id="end-home">Accueil</button></div></div>
+ <span class="version">R20 · L’ÉCLIPSE · CJAJLK GAMES</span>
+</main><script src="missions.js"></script><script src="game.js"></script></body></html>
